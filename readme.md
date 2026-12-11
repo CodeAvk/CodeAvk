@@ -52,7 +52,7 @@ class Abhisek:
         return "Idea -> API -> UI -> AI -> Production"
 ```
 
-- 💻 Building scalable backend and frontend applications.
+- 💻 Building scalable backend and frontend applications
 - 🤖 Exploring AI, LLM applications and intelligent automation.
 - 🏥 Working with medical imaging technologies and DICOM workflows.
 - 🚀 Interested in building useful products from idea to production.
